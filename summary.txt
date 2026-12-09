@@ -1,0 +1,8 @@
+Monte Carlo Stock Price Simulation
+
+Initial price: $137.50
+Mean final price: $153.57
+Median final price: $147.02
+Standard deviation: $45.85
+Probability of loss: 40.88%
+Theoretical mean: $153.53
